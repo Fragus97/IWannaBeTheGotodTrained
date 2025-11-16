@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://cob6jj273uxit"]
+
+[ext_resource type="PackedScene" uid="uid://ptqt60xi3a16" path="res://static_body_2d.tscn" id="1_bf1dn"]
+[ext_resource type="PackedScene" uid="uid://c7hgi1teh808w" path="res://guy.tscn" id="1_pdiln"]
+
+[node name="LevelPierwszy" type="Node2D"]
+
+[node name="Guy" parent="." instance=ExtResource("1_pdiln")]
+position = Vector2(213, 402)
+
+[node name="StaticBody2D" parent="." instance=ExtResource("1_bf1dn")]
+position = Vector2(219, 436)
+
+[node name="StaticBody2D2" parent="." instance=ExtResource("1_bf1dn")]
+position = Vector2(283, 436)
+
+[node name="StaticBody2D3" parent="." instance=ExtResource("1_bf1dn")]
+position = Vector2(251, 436)
+
+[node name="StaticBody2D4" parent="." instance=ExtResource("1_bf1dn")]
+position = Vector2(315, 436)

@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://ptqt60xi3a16"]
+
+[ext_resource type="Texture2D" uid="uid://bhbmqhyeivyto" path="res://art/trawkaPlatforma.png" id="1_yjt17"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ypqmy"]
+size = Vector2(32, 32)
+
+[node name="StaticBody2D" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_yjt17")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_ypqmy")
